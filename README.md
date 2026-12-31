@@ -1,7 +1,7 @@
 # Pictures on Mabel's website
 
-The pictures in the tabs of [Mabel's front page](https://mabelguide.github.io/mabelguide/), and nothing
-else. [Mabel](https://github.com/mabelguide/mabelguide) is a second-screen companion for PC games. Each
+The pictures in the tabs of [Mabel's front page](https://mabelguide.github.io/mabelguide/) and on its
+games' pages, and nothing else. [Mabel](https://github.com/mabelguide/mabelguide) is a second-screen companion for PC games. Each
 picture shows Mabel's own screen beside a game the person playing owns, with that game's art in it.
 
 | File | What it shows | Game and owner |
@@ -12,6 +12,24 @@ picture shows Mabel's own screen beside a game the person playing owns, with tha
 | `tab-manual.webp` | The Manual | Castlevania: Symphony of the Night © Konami |
 | `tab-chat.webp`, `tab-chat-phone.webp` | Chat | The Legend of Zelda: Majora's Mask © Nintendo |
 | `tab-guide.webp`, `tab-guide-phone.webp` | A walkthrough of your own | Chrono Trigger © Square Enix |
+
+Each of these games has nine pictures: the game itself (`<game>-game.webp`), and Mabel's Map, Items,
+Missions and Manual on a tablet and on a phone (`<game>-map-tablet.webp` and so on).
+
+| Files | Game and owner |
+|---|---|
+| `ship-of-harkinian-*.webp` | The Legend of Zelda: Ocarina of Time © Nintendo, running in Ship of Harkinian |
+| `a-link-to-the-past-*.webp` | The Legend of Zelda: A Link to the Past © Nintendo |
+| `final-fantasy-vii-*.webp` | Final Fantasy VII © Square Enix |
+| `super-mario-sunshine-*.webp` | Super Mario Sunshine © Nintendo |
+| `final-fantasy-vi-*.webp` | Final Fantasy VI © Square Enix |
+| `super-metroid-*.webp` | Super Metroid © Nintendo |
+| `metal-gear-solid-*.webp` | Metal Gear Solid © Konami |
+| `silent-hill-*.webp` | Silent Hill © Konami |
+| `chrono-trigger-*.webp` | Chrono Trigger © Square Enix |
+| `castlevania-sotn-*.webp` | Castlevania: Symphony of the Night © Konami |
+| `earthbound-*.webp` | EarthBound © Nintendo |
+| `blasphemous-*.webp` | Blasphemous © The Game Kitchen / Team17 |
 
 ## Who they belong to
 
