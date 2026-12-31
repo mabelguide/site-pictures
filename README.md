@@ -13,7 +13,7 @@ picture shows Mabel's own screen beside a game the person playing owns, with tha
 | `tab-chat.webp`, `tab-chat-phone.webp` | Chat | The Legend of Zelda: Majora's Mask © Nintendo |
 | `tab-guide.webp`, `tab-guide-phone.webp` | A walkthrough of your own | Chrono Trigger © Square Enix |
 
-Each of these games has nine pictures: the game itself (`<game>-game.webp`), and Mabel's Map, Items,
+Each of these games has up to nine pictures: the game itself (`<game>-game.webp`), and Mabel's Map, Items,
 Missions and Manual on a tablet and on a phone (`<game>-map-tablet.webp` and so on).
 
 | Files | Game and owner |
@@ -30,6 +30,10 @@ Missions and Manual on a tablet and on a phone (`<game>-map-tablet.webp` and so 
 | `castlevania-sotn-*.webp` | Castlevania: Symphony of the Night © Konami |
 | `earthbound-*.webp` | EarthBound © Nintendo |
 | `blasphemous-*.webp` | Blasphemous © The Game Kitchen / Team17 |
+| `2ship2harkinian-*.webp` | The Legend of Zelda: Majora’s Mask © Nintendo, running in 2 Ship 2 Harkinian |
+| `demons-souls-*.webp` | Demon’s Souls © Sony Interactive Entertainment |
+| `sonic-adventure-*.webp` | Sonic Adventure © SEGA |
+| `paper-mario-ttyd-*.webp` | Paper Mario: The Thousand-Year Door © Nintendo |
 
 ## Who they belong to
 
